@@ -1,0 +1,71 @@
+.list-navbar {
+    list-style-type: none;
+    padding-left: unset;
+    display: flex;
+}
+
+.list-navbar li {
+    display: inline;
+}
+
+.list-navbar a {
+    text-decoration: none;
+    color: black;
+    background-color: antiquewhite;
+    padding: 20px 25px;
+}
+
+.list-navbar a:focus {
+    outline: none;
+    background-color: rgb(168, 164, 164);
+}
+
+.list-navbar a:hover {
+    background-color: rgb(168, 164, 164);
+}
+
+.list-navbar a:active {
+    background-color: grey;
+}
+
+#navbar {
+    background-color: antiquewhite;
+    padding: 4px;
+}
+
+body {
+    margin: unset;
+}
+
+@media (max-width: 668px) {
+    .list-navbar {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: hidden;
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .list-navbar li {
+      /*flex-grow: 1 --> quanto l'elemento può crescere;
+        flex-shrink: 1 --> quanto può ridursi quando non c'è spazio;
+        flex-basis: auto;  --> dimensione iniziale prima delle regole di crescita o riduzione*/
+        flex: 1 1 auto;
+        text-align: center;
+        height: 58.4px;
+    }
+
+    .list-navbar a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        padding: 0;
+    }
+
+    #navbar {
+        padding: 0;
+    }
+}

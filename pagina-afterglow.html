@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-cocktail.css">
+    <link rel="stylesheet" href="navbar.css">
+    <script src="utilities.js"></script>
+    <title>Afterglow</title>
+</head>
+
+<body>
+    <div id="navbar">
+        <ul class="list-navbar">
+          <li><a href="home.html" onclick="this.blur();">Home</a></li>
+          <li><a href="#" onclick="this.blur();">About</a></li>
+          <li><a href="#" onclick="this.blur();">Contacts</a></li>
+          <li><a href="#" onclick="this.blur();">Settings</a></li>
+        </ul>
+      </div>
+
+    <div id="box-content">
+        <figure id="box-img">
+            <h1>Afterglow</h1>
+            <img src="https://www.thecocktaildb.com/images/media/drink/vuquyv1468876052.jpg" alt="afterglow">
+        </figure>
+
+
+        <div id="box-ingredients">
+            <h2>Ingredients</h2>
+        </div>
+    </div>
+
+    <div id="box-instructions">
+        <h2>Instructions</h2>
+    </div>
+
+    <div id="box-glass">
+        <h2>Glass</h2>
+    </div>
+
+    <script>
+        fetchCocktailId("https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12560");
+    </script>
+</body>
+
+</html>
